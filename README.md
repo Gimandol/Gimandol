@@ -38,6 +38,17 @@ Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware I
 
 ---
 
+### Data Science Workshop / 데이터 분석 워크샵 / データサイエンスワークショップ
+
+#### 📊 [Kikagaku × Doda Campus – Data Science & Customer Conversion Analysis](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop)
+> **Scope:** Data Science Workshop & Final DX Assignment (Apr–May 2026 · 64,000-row marketing dataset)
+
+- **Curriculum & Practice:** Completed 14 notebooks covering Python linear regression, EDA, hypothesis testing (t-test, chi-squared), multiple regression (OLS), PCA, and K-Means clustering across hotel review and marketing datasets
+- **Final Conversion Analysis:** Evaluated offer (`Discount 18.3% > BOGO 15.1% > No Offer 10.6%`), channel (`Multichannel 17.2% > Web 15.9% > Phone 12.7%`), and regional effects; checked effect size (`Cramér's V = 0.074`) to avoid over-interpreting large-N p-values
+- **Segmentation & Modeling:** Improved OLS `R²` (`0.023 → 0.034`) via One-Hot Encoding, segmented customers into 3 K-Means clusters, and interpreted 4 principal components (97.0% cumulative variance) into actionable retention insights ([Portfolio Summary](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop/blob/main/docs/portfolio_summary.md))
+
+---
+
 ### Tools & Stack / 사용 기술 / 使用ツール
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
@@ -45,3 +56,6 @@ Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware I
 ![Wokwi](https://img.shields.io/badge/Wokwi-Circuit%20Sim-4A154B?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
