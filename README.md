@@ -1,4 +1,4 @@
-# Hi, I'm Gimandol 👋
+# Hi, I'm Hansol Kim 👋
 
 **Mechanical Systems Engineering Student @ Doshisha University (同志社大学 機械システム工学科)**
 Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware Integration**
