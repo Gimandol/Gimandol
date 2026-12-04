@@ -40,12 +40,12 @@ Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware I
 
 ### Data Science Workshop / 데이터 분석 워크샵 / データサイエンスワークショップ
 
-#### 📊 [Kikagaku × Doda Campus – Data Science & Customer Conversion Analysis](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop)
-> **Scope:** Data Science Workshop & Final DX Assignment (Apr–May 2026 · 64,000-row marketing dataset)
+#### 📊 [Kikagaku × Doda Campus – Data Science & Multivariate Analysis Workshop](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop)
+> **Scope:** Data Science Workshop & Two Case Studies (Apr–May 2026 · 14 notebooks covering EDA, Hypothesis Testing, OLS, PCA & K-Means)
 
-- **Curriculum & Practice:** Completed 14 notebooks covering Python linear regression, EDA, hypothesis testing (t-test, chi-squared), multiple regression (OLS), PCA, and K-Means clustering across hotel review and marketing datasets
-- **Final Conversion Analysis:** Evaluated offer (`Discount 18.3% > BOGO 15.1% > No Offer 10.6%`), channel (`Multichannel 17.2% > Web 15.9% > Phone 12.7%`), and regional effects; checked effect size (`Cramér's V = 0.074`) to avoid over-interpreting large-N p-values
-- **Segmentation & Modeling:** Improved OLS `R²` (`0.023 → 0.034`) via One-Hot Encoding, segmented customers into 3 K-Means clusters, and interpreted 4 principal components (97.0% cumulative variance) into actionable retention insights ([Portfolio Summary](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop/blob/main/docs/portfolio_summary.md))
+- **Case Study 1 – Marketing Conversion (64,000 rows):** Evaluated offer (`Discount 18.3% > BOGO 15.1% > No Offer 10.6%`) and channel (`Multichannel 17.2% > Web 15.9% > Phone 12.7%`) effects with `Cramér's V = 0.074` effect-size checks; improved OLS `R²` (`0.023 → 0.034`) via One-Hot Encoding, segmented 3 K-Means clusters, and interpreted 4 PCA components (97.0% variance)
+- **Case Study 2 – Hotel Web Reviews (10,000 rows):** Combined OLS, K-Means (3 clusters), and 3-axis PCA (Overall / Environment / Hospitality) to propose a 4-tier satisfaction improvement roadmap prioritizing **Wi-Fi** and **Stay Comfort**
+- **Statistical Toolkit:** Implemented linear regression from scratch, t-tests, Mann-Whitney U, chi-squared tests, `StandardScaler`, `statsmodels.OLS`, `PCA` (3D), and `KMeans` ([Portfolio Summary](https://github.com/Gimandol/kikagaku-dodacampus-ds-workshop/blob/main/docs/portfolio_summary.md))
 
 ---
 
