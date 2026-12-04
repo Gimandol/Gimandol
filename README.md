@@ -27,6 +27,17 @@ Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware I
 
 ---
 
+### Side Project / 사이드 프로젝트 / サイドプロジェクト
+
+#### 🗺️ [Aura – Location-Based Space Discovery Web App](https://github.com/Gimandol/Aura-Map-app-for-nice-place-around-you)
+> **Scope:** Personal Prototype & Iterative Improvement (Google AI Studio → Antigravity)
+
+- **Concept:** Built a map-based web app (React, TypeScript, Leaflet, Firebase, Gemini API) for discovering cafés, architecture, galleries, and parks nearby
+- **Debugging & Practical Fixes:** Worked around Free Tier API grounding limits (`429`) with an OpenStreetMap Overpass + Wikipedia fallback, fixed Overpass radial timeouts using bounding-box queries, and resolved a Firestore path crash caused by `/` in place names
+- **Usability Iteration:** Improved map legibility and category distinction, added representative place thumbnails, and recorded troubleshooting steps in `DEVLOG.md`
+
+---
+
 ### Tools & Stack / 사용 기술 / 使用ツール
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
