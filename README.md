@@ -30,11 +30,17 @@ Interested in **Mechatronics, Embedded Control Systems, and Practical Hardware I
 ### Side Project / 사이드 프로젝트 / サイドプロジェクト
 
 #### 🗺️ [Aura – Location-Based Space Discovery Web App](https://github.com/Gimandol/Aura-Map-app-for-nice-place-around-you)
-> **Scope:** Personal Prototype & Iterative Improvement (Google AI Studio → Antigravity)
+> **Approach:** AI-Assisted Prototyping (Google AI Studio → Antigravity) with Human-Led Debugging & Browser E2E Verification
 
-- **Concept:** Built a map-based web app (React, TypeScript, Leaflet, Firebase, Gemini API) for discovering cafés, architecture, galleries, and parks nearby
-- **Debugging & Practical Fixes:** Worked around Free Tier API grounding limits (`429`) with an OpenStreetMap Overpass + Wikipedia fallback, fixed Overpass radial timeouts using bounding-box queries, and resolved a Firestore path crash caused by `/` in place names
-- **Usability Iteration:** Improved map legibility and category distinction, added representative place thumbnails, and recorded troubleshooting steps in `DEVLOG.md`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gimandol/Aura-Map-app-for-nice-place-around-you/main/docs/screenshots/map-view.png" alt="Aura Main Map and Category Filter View" width="38%" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Gimandol/Aura-Map-app-for-nice-place-around-you/main/docs/screenshots/place-detail.png" alt="Aura Place Detail Sheet and Aura Radar Chart" width="38%" />
+</p>
+
+- **Concept & Features:** Built a map-based curation web app (React 19, TypeScript, Leaflet, Firebase, Gemini Interactions API) with 10 color-coded categories, real-photo matching (OSM / Wikidata / Wikipedia / Wikimedia Commons), 5-axis Aura radar charts, AR viewfinder (360° drag fallback), and JP/EN/KR UI
+- **Debugging & Practical Fixes:** Handled Free Tier API grounding limits (`429`) via an automatic OpenStreetMap Overpass + Wikipedia fallback, resolved Overpass radial timeouts with bounding-box queries (+ mirror fallback), blocked AI place hallucinations, and fixed a Firestore `/` path crash (`sanitizeFirestoreId` + `ErrorBoundary`)
+- **Performance & Documentation:** Split a 1.94 MB bundle into 6 chunks (<500 kB each), structured trilingual (JP/EN/KR) README documentation, and logged full troubleshooting iterations in [`DEVLOG.md`](https://github.com/Gimandol/Aura-Map-app-for-nice-place-around-you/blob/main/DEVLOG.md)
 
 ---
 
